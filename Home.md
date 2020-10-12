@@ -6,16 +6,16 @@
 
 Opening Screen:
 
-![image](https://user-images.githubusercontent.com/72609649/95733376-ba90bd00-0c8a-11eb-8101-c23b4179f0a4.png)
+![Opening Screen](https://user-images.githubusercontent.com/72609649/95734547-448d5580-0c8c-11eb-8b31-7a076bb85014.png)
 
 Playing Screen:
 
-![image](https://user-images.githubusercontent.com/72609649/95733585-07749380-0c8b-11eb-876e-1bcc81600026.png)
+![Playing Screen](https://user-images.githubusercontent.com/72609649/95734567-49520980-0c8c-11eb-9191-d00e12e76d05.png)
 
 Winner Screen:
 
-![image](https://user-images.githubusercontent.com/72609649/95733598-0ba0b100-0c8b-11eb-9518-3874c33e9a88.png)
+![Winner Screen](https://user-images.githubusercontent.com/72609649/95734571-4ce59080-0c8c-11eb-979c-130c831a12ce.png)
 
 Class Diagram:
 
-![image](https://user-images.githubusercontent.com/72609649/95733613-0fccce80-0c8b-11eb-8ee6-632b10af3381.png)
+![Class Diagram](https://user-images.githubusercontent.com/72609649/95734582-51aa4480-0c8c-11eb-9ea7-04f6800a2024.png)
